@@ -1,5 +1,8 @@
 from bar import Bar
+from bar_chart import BarChart
+K = 10
 infile = open("football.txt", encoding="utf-8")
+
 
 title = infile.readline().strip()
 x_label= infile.readline().strip()
@@ -37,7 +40,20 @@ for line in infile:
 
 infile.close()
 periods = sorted(bars_by_year.keys())
+chart = BarChart(title, x_label, source)
 
-print(periods[0])
-print(periods[-1])
-print(len(periods))
+for period in periods:
+    ranked_bars = sorted(bars_by_year[period], reverse=True)
+    top_bars = ranked_bars[:K]
+
+    chart.reset()
+    chart.set_caption(str(period))
+
+    for bar in top_bars:
+        chart.add(bar.get_name(), bar.get_value(),bar.get_category())
+
+
+    chart.draw()
+    chart.pause(0.1)
+
+chart.leave_window_open()

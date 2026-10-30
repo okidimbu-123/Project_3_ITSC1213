@@ -66,7 +66,7 @@ if __name__ == "__main__":
         zero=Bar("Zero", 0,"x")
         print(zero.get_value())
     except ValueError:
-        print("0")
+        print("FAIL: zero was rejected")
 
     try:
         Bar("A",10,None)

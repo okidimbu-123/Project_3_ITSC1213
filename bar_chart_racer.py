@@ -96,4 +96,4 @@ for period in periods:
     chart.pause(0.1)                 # wait before the next year (2.1 s while testing; use 0.1 for the final run)
 
 # Keep the final frame on screen until the user closes the window.
-chart.leave_window_open()
+chart.show()

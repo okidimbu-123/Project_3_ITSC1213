@@ -49,3 +49,12 @@ In 1968, Real Madrid ranked first with an Elo rating of 1,887.
 In 2019, it ranked sixth with an Elo rating of 1,927.
 Although its rating increased by 40 points, its ranking dropped because other clubs had higher ratings compared to Real Madrid.
 This shows that a club's ranking depends on both its own performance and the performance of other clubs in the dataset.
+
+Animation Testing Evidence:
+
+I captured four screenshots of my animation from
+1960, 1968, 1990, and 2019. These screenshots show
+how the top 10 football clubs and their Elo ratings
+change over time. They also demonstrate that the
+animation successfully displays different yearly
+rankings throughout the 60-year period.

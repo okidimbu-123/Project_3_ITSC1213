@@ -48,6 +48,11 @@ for line in infile:
     value = int(fields[3])         # the Elo rating, converted from text to a number
     category = fields[4]           # the club's country, used to color the bar
 
+    # Test: print each record to check it was read correctly.
+    # Turned off so it doesn't print every record.
+    #print(period, name, detail, value, category)
+
+
     # Build a Bar object for this record.
     bar = Bar(name, value, category)
 

@@ -58,3 +58,10 @@ how the top 10 football clubs and their Elo ratings
 change over time. They also demonstrate that the
 animation successfully displays different yearly
 rankings throughout the 60-year period.
+
+Issue or Challenge Encountered:
+One challenge was deciding how to manage the large number of records in the original dataset.
+ It had about 2,860 weekly snapshots, which would create too many frames for the animation.
+  I looked at the available dates and confirmed that January 1 snapshots were available for each year from 1960 to 2019. 
+  To simplify this, I filtered the records to include only January 1 of each year.
+   This reduced the animation to 60 yearly frames and made it easier to see the changes in club rankings.

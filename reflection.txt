@@ -1,30 +1,51 @@
 Phase 2 Reflection:
 
-Dataset Choice: 
-    -For this project I decided to go with the "The best clubs in europe from 1960-2019" dataset (football.txt). It was one that was provided already.
-    -The source is clubelo.com. In this dataset each record shows one clubs Elo rating on a given date.
-    - The format is: date, name, country, value, category. 
-    - I chose this dataset because i enjoy sports and im interested in seeing how the top clubs in europe chnaged over a 60 yeaar time frame
-
+Dataset Choice:
+- For this project, I chose the dataset titled "The Best Clubs in Europe from 1960-2019" (football.txt), which was provided. 
+- The source is clubelo.com. In this dataset, each record shows a club's Elo rating on a given date. 
+- The format includes the following fields: date, name, country, value, and category. 
+- I selected this dataset because I enjoy sports and am interested in analyzing how the top clubs in Europe evolved over a 60-year time frame.
 
 Measure and Time Periods:
-    - Item: the name of the club (467 different clubs)
-    - Measure: the club Elo rating which is number from 1582-2107.
-        - The higher the elo rating means its a stronger club which could be represented well for ranking using bar length
-    - Category: The club country (about 35 countries) ad each country get a specific color
-    - Time Period: one frame per year, from 1960-2019 (60 frames)
+- Item: The name of the club (467 different clubs).
+- Measure: The club Elo rating, ranging from 1582 to 2107. A higher Elo rating indicates a stronger club, which can be effectively represented in the ranking through the length of the bars. 
+- Category: The country of the club (approximately 35 countries), with each country represented by a specific color. 
+- Time Period: One frame per year, covering the years 1960-2019 (60 frames).
 
-With the oringinal file it had weekly snapshots roughly 2860 which would make my bar chart animation to be very long.
-instead im going to use the first snapshot avaie for each year for eample 1960-01-01.
-I wont combine records so there wont be any averaging, and eac club has one value per year.
-
+The original dataset contains roughly 2,860 weekly snapshots, which would make my bar chart animation excessively long. Instead, I plan to use the first snapshot available for each year, for example, 1960-01-01. I won't combine records or average values, resulting in each club having one value per year.
 
 Changes to Prepare the Data:
-    - I havent modified the dataset yet. It already formatted in the required way
-    - The data is already in the correct format, and all values are integers with no commas.
-    - Therefore, no rounding or scaling is needed. I will filter by year in my program instead of changing the file.
+- So far, I have not modified the dataset as it is already formatted correctly. 
+- The data is presented in the required format, with all values as integers and no commas. 
+- Therefore, no rounding or scaling is needed. I will filter by year in my program rather than changing the file itself.
 
-Additional:
-I noticed that the source spells "Scotland" as "Scottland." I left it as is. 
-I also kept West Germany and Germany as separate categories because they were different countries during this time.
+Additional Notes:
+I noticed that the source spells "Scotland" as "Scottland." I have left it as is. Additionally, I have kept "West Germany" and "Germany" as separate categories since they existed as different countries during this time period.
 
+Testing and Debugging:
+During testing, my program ran without major errors.
+I checked my static bar chart using three sample bars to ensure the names, values, colors, and ranking order were correct.
+I also tested my football bar chart animation to confirm that it read the dataset and displayed the football clubs with their Elo ratings.
+The charts showed the expected results, so I did not need to fix any major issues.
+
+How the animation works:
+The program reads a football dataset and organizes the records by year. 
+Each record includes a date, club name, country, Elo rating, and category.
+ It uses the January 1 snapshot from each year to create a yearly frame for the animation. 
+ The program creates a Bar object for each club and stores these objects in a dictionary based on their year.
+  The clubs are sorted from highest to lowest Elo rating. The program then picks the top 10 clubs for each year and displays them in a bar chart. 
+  This process repeats for each year from 1960 to 2019, creating an animation that shows how the rankings change over time.
+
+For example, in 1968, the program selects records from January 1, 1968, and ranks the clubs by their Elo ratings.
+ Real Madrid ranks first with an Elo rating of 1,887, followed by Manchester United with 1,859 and Inter Milan with 1,855. 
+ The program continues this ranking until it has the top 10 clubs. 
+ These clubs are shown as bars, with their names and Elo ratings beside them.
+  This helps viewers compare the clubs' ratings and see which teams were the strongest that year.
+
+Comparing Rankings Between Two Years:
+
+I chose Real Madrid to compare its ranking between 1968 and 2019. 
+In 1968, Real Madrid ranked first with an Elo rating of 1,887. 
+In 2019, it ranked sixth with an Elo rating of 1,927.
+Although its rating increased by 40 points, its ranking dropped because other clubs had higher ratings compared to Real Madrid.
+This shows that a club's ranking depends on both its own performance and the performance of other clubs in the dataset.

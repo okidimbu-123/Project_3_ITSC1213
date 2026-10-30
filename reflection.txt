@@ -1,0 +1,30 @@
+Phase 2 Reflection:
+
+Dataset Choice: 
+    -For this project I decided to go with the "The best clubs in europe from 1960-2019" dataset (football.txt). It was one that was provided already.
+    -The source is clubelo.com. In this dataset each record shows one clubs Elo rating on a given date.
+    - The format is: date, name, country, value, category. 
+    - I chose this dataset because i enjoy sports and im interested in seeing how the top clubs in europe chnaged over a 60 yeaar time frame
+
+
+Measure and Time Periods:
+    - Item: the name of the club (467 different clubs)
+    - Measure: the club Elo rating which is number from 1582-2107.
+        - The higher the elo rating means its a stronger club which could be represented well for ranking using bar length
+    - Category: The club country (about 35 countries) ad each country get a specific color
+    - Time Period: one frame per year, from 1960-2019 (60 frames)
+
+With the oringinal file it had weekly snapshots roughly 2860 which would make my bar chart animation to be very long.
+instead im going to use the first snapshot avaie for each year for eample 1960-01-01.
+I wont combine records so there wont be any averaging, and eac club has one value per year.
+
+
+Changes to Prepare the Data:
+    - I havent modified the dataset yet. It already formatted in the required way
+    - The data is already in the correct format, and all values are integers with no commas.
+    - Therefore, no rounding or scaling is needed. I will filter by year in my program instead of changing the file.
+
+Additional:
+I noticed that the source spells "Scotland" as "Scottland." I left it as is. 
+I also kept West Germany and Germany as separate categories because they were different countries during this time.
+

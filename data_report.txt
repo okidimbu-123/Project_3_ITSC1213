@@ -1,0 +1,386 @@
+FOOTBALL DATA REPORT Dataset: The best football clubs in Europe from
+1960 to 2019 Source: Source: clubelo.com Measure: Elo rating Time
+Period: 1960–2019 Period selection: January 1 snapshot for each year
+
+YEAR: 1960 Total records: 100 TOP 10 CLUBS: 1. Real Madrid - 1981 -
+Spain 2. Barcelona - 1942 - Spain 3. Athletic Bilbao - 1839 - Spain 4.
+Rapid Wien - 1810 - Austria 5. Atlético Madrid - 1804 - Spain 6.
+Fiorentina - 1792 - Italy 7. Ujpest - 1790 - Hungary 8. Honved - 1787 -
+Hungary 9. A.C. Milan - 1786 - Italy 10. Nimes - 1784 - France
+
+YEAR: 1961 Total records: 100 TOP 10 CLUBS: 1. Real Madrid - 2030 -
+Spain 2. Barcelona - 1973 - Spain 3. Tottenham - 1857 - England 4.
+Atlético Madrid - 1822 - Spain 5. Hamburg - 1803 - West Germany 6.
+Athletic Bilbao - 1801 - Spain 7. Burnley - 1800 - England 8. Ujpest -
+1794 - Hungary 9. Wolves - 1792 - England 10. Sevilla - 1779 - Spain
+
+YEAR: 1962 Total records: 100 TOP 10 CLUBS: 1. Real Madrid - 2053 -
+Spain 2. Atlético Madrid - 1857 - Spain 3. Barcelona - 1855 - Spain 4.
+A.C. Milan - 1802 - Italy 5. Juventus - 1798 - Italy 6. Fiorentina -
+1797 - Italy 7. Vasas SC - 1794 - Hungary 8. Benfica - 1789 - Portugal
+9. Inter Milan - 1789 - Italy 10. Hamburg - 1773 - West Germany
+
+YEAR: 1963 Total records: 100 TOP 10 CLUBS: 1. Real Madrid - 1918 -
+Spain 2. Inter Milan - 1856 - Italy 3. A.C. Milan - 1849 - Italy 4.
+Barcelona - 1830 - Spain 5. Atlético Madrid - 1823 - Spain 6.
+Fiorentina - 1823 - Italy 7. Spartak Moskva - 1809 - Soviet Union 8.
+Benfica - 1799 - Portugal 9. Tottenham - 1789 - England 10. Juventus -
+1782 - Italy
+
+YEAR: 1964 Total records: 100 TOP 10 CLUBS: 1. Real Madrid - 1954 -
+Spain 2. A.C. Milan - 1869 - Italy 3. Inter Milan - 1858 - Italy 4.
+Barcelona - 1808 - Spain 5. FC Köln - 1798 - West Germany 6. Juventus -
+1795 - Italy 7. Bologna - 1794 - Italy 8. Spartak Moskva - 1789 - Soviet
+Union 9. Benfica - 1784 - Portugal 10. Tottenham - 1779 - England
+
+YEAR: 1965 Total records: 100 TOP 10 CLUBS: 1. Real Madrid - 1965 -
+Spain 2. A.C. Milan - 1928 - Italy 3. Inter Milan - 1894 - Italy 4.
+Benfica - 1836 - Portugal 5. Bologna - 1831 - Italy 6. Manchester
+United - 1812 - England 7. Barcelona - 1806 - Spain 8. FC Köln - 1801 -
+West Germany 9. Atlético Madrid - 1795 - Spain 10. Rangers - 1778 -
+Scottland
+
+YEAR: 1966 Total records: 100 TOP 10 CLUBS: 1. Inter Milan - 1933 -
+Italy 2. Real Madrid - 1895 - Spain 3. A.C. Milan - 1865 - Italy 4.
+Atlético Madrid - 1847 - Spain 5. Manchester United - 1844 - England 6.
+Liverpool - 1835 - England 7. Leeds United - 1832 - England 8. Benfica -
+1807 - Portugal 9. Burnley - 1801 - England 10. Muenchen 60 - 1794 -
+West Germany
+
+YEAR: 1967 Total records: 100 TOP 10 CLUBS: 1. Real Madrid - 1939 -
+Spain 2. Inter Milan - 1918 - Italy 3. Celtic - 1828 - Scottland 4.
+Rangers - 1820 - Scottland 5. Manchester United - 1805 - England 6.
+Juventus - 1804 - Italy 7. Barcelona - 1803 - Spain 8. Vasas SC - 1803 -
+Hungary 9. Atlético Madrid - 1791 - Spain 10. Liverpool - 1791 - England
+
+YEAR: 1968 Total records: 100 TOP 10 CLUBS: 1. Real Madrid - 1887 -
+Spain 2. Manchester United - 1859 - England 3. Inter Milan - 1855 -
+Italy 4. Celtic - 1853 - Scottland 5. Rangers - 1849 - Scottland 6.
+Barcelona - 1824 - Spain 7. Nürnberg - 1823 - West Germany 8. A.C.
+Milan - 1817 - Italy 9. Muenchen 60 - 1816 - West Germany 10. Juventus -
+1813 - Italy
+
+YEAR: 1969 Total records: 100 TOP 10 CLUBS: 1. Celtic - 1897 - Scottland
+2. A.C. Milan - 1889 - Italy 3. Real Madrid - 1872 - Spain 4.
+Liverpool - 1859 - England 5. Everton - 1843 - England 6. Leeds United -
+1842 - England 7. Inter Milan - 1841 - Italy 8. Rangers - 1829 -
+Scottland 9. Fiorentina - 1822 - Italy 10. Ferencvaros - 1811 - Hungary
+
+YEAR: 1970 Total records: 100 TOP 10 CLUBS: 1. Leeds United - 1899 -
+England 2. Everton - 1857 - England 3. A.C. Milan - 1845 - Italy 4.
+Fiorentina - 1833 - Italy 5. Inter Milan - 1826 - Italy 6. Liverpool -
+1825 - England 7. Gladbach - 1821 - West Germany 8. Ajax - 1820 -
+Netherlands 9. Celtic - 1817 - Scottland 10. Cagliari - 1815 - Italy
+
+YEAR: 1971 Total records: 100 TOP 10 CLUBS: 1. Leeds United - 1912 -
+England 2. Bayern Munich - 1866 - West Germany 3. Celtic - 1864 -
+Scottland 4. Arsenal - 1859 - England 5. Gladbach - 1845 - West Germany
+6. Chelsea - 1840 - England 7. A.C. Milan - 1828 - Italy 8. Cagliari -
+1827 - Italy 9. Ajax - 1813 - Netherlands 10. Everton - 1813 - England
+
+YEAR: 1972 Total records: 100 TOP 10 CLUBS: 1. Celtic - 1878 - Scottland
+2. Ajax - 1871 - Netherlands 3. Bayern Munich - 1859 - West Germany 4.
+Inter Milan - 1857 - Italy 5. A.C. Milan - 1852 - Italy 6. Gladbach -
+1848 - West Germany 7. Leeds United - 1843 - England 8. Arsenal - 1839 -
+England 9. Juventus - 1830 - Italy 10. Feyenoord - 1825 - Netherlands
+
+YEAR: 1973 Total records: 100 TOP 10 CLUBS: 1. Liverpool - 1932 -
+England 2. Ajax - 1909 - Netherlands 3. Bayern Munich - 1901 - West
+Germany 4. Leeds United - 1899 - England 5. Celtic - 1855 - Scottland 6.
+Benfica - 1848 - Portugal 7. Arsenal - 1846 - England 8. Derby - 1838 -
+England 9. Tottenham - 1828 - England 10. Feyenoord - 1802 - Netherlands
+
+YEAR: 1974 Total records: 100 TOP 10 CLUBS: 1. Ajax - 1913 - Netherlands
+2. Leeds United - 1906 - England 3. Liverpool - 1891 - England 4. Bayern
+Munich - 1848 - West Germany 5. Celtic - 1841 - Scottland 6. Derby -
+1805 - England 7. Feyenoord - 1802 - Netherlands 8. Ipswich - 1794 -
+England 9. Arsenal - 1791 - England 10. Benfica - 1790 - Portugal
+
+YEAR: 1975 Total records: 100 TOP 10 CLUBS: 1. Feyenoord - 1880 -
+Netherlands 2. Ajax - 1849 - Netherlands 3. Juventus - 1836 - Italy 4.
+Gladbach - 1829 - West Germany 5. Liverpool - 1818 - England 6. Leeds
+United - 1815 - England 7. Bayern Munich - 1795 - West Germany 8.
+Twente - 1790 - Netherlands 9. Barcelona - 1780 - Spain 10. Ipswich -
+1772 - England
+
+YEAR: 1976 Total records: 100 TOP 10 CLUBS: 1. Gladbach - 1929 - West
+Germany 2. Liverpool - 1852 - England 3. Ajax - 1831 - Netherlands 4.
+Leeds United - 1831 - England 5. Derby - 1812 - England 6. Feyenoord -
+1797 - Netherlands 7. Hamburg - 1793 - West Germany 8. PSV - 1792 -
+Netherlands 9. Juventus - 1789 - Italy 10. Dynamo Kyiv - 1784 - Soviet
+Union
+
+YEAR: 1977 Total records: 100 TOP 10 CLUBS: 1. Liverpool - 1879 -
+England 2. Gladbach - 1865 - West Germany 3. Feyenoord - 1822 -
+Netherlands 4. Juventus - 1822 - Italy 5. Ipswich - 1817 - England 6.
+Barcelona - 1802 - Spain 7. Bayern Munich - 1796 - West Germany 8.
+Torino - 1785 - Italy 9. Manchester City - 1783 - England 10. QPR -
+1777 - England
+
+YEAR: 1978 Total records: 100 TOP 10 CLUBS: 1. Liverpool - 1860 -
+England 2. PSV - 1843 - Netherlands 3. Gladbach - 1818 - West Germany 4.
+Juventus - 1818 - Italy 5. Magdeburg - 1802 - East Germany 6. Manchester
+City - 1796 - England 7. Eintracht Frankfurt - 1788 - West Germany 8. FC
+Köln - 1784 - West Germany 9. Barcelona - 1783 - Spain 10. Dresden -
+1780 - East Germany
+
+YEAR: 1979 Total records: 100 TOP 10 CLUBS: 1. Liverpool - 1938 -
+England 2. Forest - 1867 - England 3. West Bromwich Albion - 1861 -
+England 4. Everton - 1843 - England 5. Arsenal - 1828 - England 6.
+Gladbach - 1826 - West Germany 7. Hamburg - 1812 - West Germany 8. FC
+Köln - 1809 - West Germany 9. Stuttgart - 1787 - West Germany 10.
+Manchester City - 1783 - England
+
+YEAR: 1980 Total records: 100 TOP 10 CLUBS: 1. Liverpool - 1907 -
+England 2. Hamburg - 1897 - West Germany 3. Bayern Munich - 1868 - West
+Germany 4. FC Köln - 1856 - West Germany 5. Stuttgart - 1848 - West
+Germany 6. Eintracht Frankfurt - 1830 - West Germany 7. Gladbach -
+1822 - West Germany 8. Real Madrid - 1814 - Spain 9. Forest - 1786 -
+England 10. Dresden - 1785 - East Germany
+
+YEAR: 1981 Total records: 100 TOP 10 CLUBS: 1. Bayern Munich - 1925 -
+West Germany 2. Hamburg - 1912 - West Germany 3. Liverpool - 1857 -
+England 4. Stuttgart - 1848 - West Germany 5. Ipswich - 1836 - England
+6. Lautern - 1829 - West Germany 7. Alkmaar - 1814 - Netherlands 8. FC
+Köln - 1809 - West Germany 9. Saint-Etienne - 1802 - France 10. Real
+Madrid - 1782 - Spain
+
+YEAR: 1982 Total records: 100 TOP 10 CLUBS: 1. Bayern Munich - 1908 -
+West Germany 2. Hamburg - 1887 - West Germany 3. Real Madrid - 1829 -
+Spain 4. FC Köln - 1828 - West Germany 5. Lautern - 1805 - West Germany
+6. Ipswich - 1795 - England 7. Barcelona - 1794 - Spain 8. Liverpool -
+1792 - England 9. Real Sociedad - 1790 - Spain 10. Stuttgart - 1783 -
+West Germany
+
+YEAR: 1983 Total records: 100 TOP 10 CLUBS: 1. Hamburg - 1887 - West
+Germany 2. Bayern Munich - 1868 - West Germany 3. Liverpool - 1855 -
+England 4. Lautern - 1834 - West Germany 5. FC Köln - 1819 - West
+Germany 6. Real Madrid - 1810 - Spain 7. Celtic - 1802 - Scottland 8.
+Stuttgart - 1801 - West Germany 9. Barcelona - 1799 - Spain 10. Werder
+Bremen - 1791 - West Germany
+
+YEAR: 1984 Total records: 100 TOP 10 CLUBS: 1. Aberdeen - 1876 -
+Scottland 2. Liverpool - 1839 - England 3. Stuttgart - 1808 - West
+Germany 4. Hamburg - 1795 - West Germany 5. Benfica - 1793 - Portugal 6.
+Juventus - 1785 - Italy 7. BFC Dynamo - 1784 - East Germany 8. Celtic -
+1784 - Scottland 9. Anderlecht - 1781 - Belgium 10. Werder Bremen -
+1780 - West Germany
+
+YEAR: 1985 Total records: 100 TOP 10 CLUBS: 1. Liverpool - 1831 -
+England 2. Tottenham - 1827 - England 3. Manchester United - 1825 -
+England 4. Anderlecht - 1814 - Belgium 5. Bayern Munich - 1812 - West
+Germany 6. Werder Bremen - 1809 - West Germany 7. Aberdeen - 1805 -
+Scottland 8. Juventus - 1804 - Italy 9. Everton - 1803 - England 10.
+Hamburg - 1791 - West Germany
+
+YEAR: 1986 Total records: 100 TOP 10 CLUBS: 1. Liverpool - 1869 -
+England 2. Everton - 1862 - England 3. Juventus - 1860 - Italy 4. Bayern
+Munich - 1839 - West Germany 5. Manchester United - 1832 - England 6.
+Barcelona - 1822 - Spain 7. Werder Bremen - 1821 - West Germany 8.
+Anderlecht - 1815 - Belgium 9. Real Madrid - 1813 - Spain 10. Chelsea -
+1801 - England
+
+YEAR: 1987 Total records: 100 TOP 10 CLUBS: 1. Everton - 1880 - England
+2. Bayern Munich - 1858 - West Germany 3. Liverpool - 1858 - England 4.
+Real Madrid - 1853 - Spain 5. Barcelona - 1841 - Spain 6. Arsenal -
+1826 - England 7. Anderlecht - 1824 - Belgium 8. Juventus - 1805 - Italy
+9. Porto - 1789 - Portugal 10. Dynamo Kyiv - 1784 - Soviet Union
+
+YEAR: 1988 Total records: 100 TOP 10 CLUBS: 1. Liverpool - 1926 -
+England 2. Real Madrid - 1923 - Spain 3. Bayern Munich - 1882 - West
+Germany 4. Everton - 1872 - England 5. PSV - 1867 - Netherlands 6.
+Forest - 1840 - England 7. Werder Bremen - 1836 - West Germany 8.
+Manchester United - 1809 - England 9. Porto - 1806 - Portugal 10.
+Steaua - 1791 - Romania
+
+YEAR: 1989 Total records: 100 TOP 10 CLUBS: 1. Real Madrid - 1930 -
+Spain 2. Bayern Munich - 1901 - West Germany 3. Steaua - 1885 - Romania
+4. Liverpool - 1866 - England 5. PSV - 1850 - Netherlands 6. Werder
+Bremen - 1843 - West Germany 7. Arsenal - 1827 - England 8. Everton -
+1825 - England 9. FC Köln - 1813 - West Germany 10. Napoli - 1813 -
+Italy
+
+YEAR: 1990 Total records: 100 TOP 10 CLUBS: 1. A.C. Milan - 1897 - Italy
+2. Bayern Munich - 1877 - West Germany 3. Real Madrid - 1873 - Spain 4.
+Liverpool - 1872 - England 5. Inter Milan - 1844 - Italy 6. FC Köln -
+1832 - West Germany 7. Werder Bremen - 1824 - West Germany 8. Arsenal -
+1823 - England 9. Napoli - 1818 - Italy 10. Dinamo Bucuresti - 1813 -
+Romania
+
+YEAR: 1991 Total records: 100 TOP 10 CLUBS: 1. A.C. Milan - 1980 - Italy
+2. Liverpool - 1924 - England 3. Sampdoria - 1920 - Italy 4. Inter
+Milan - 1918 - Italy 5. Juventus - 1894 - Italy 6. Arsenal - 1879 -
+England 7. Napoli - 1858 - Italy 8. Bayern Munich - 1855 - West Germany
+9. Porto - 1833 - Portugal 10. Roma - 1830 - Italy
+
+YEAR: 1992 Total records: 100 TOP 10 CLUBS: 1. A.C. Milan - 1952 - Italy
+2. Liverpool - 1858 - England 3. Sampdoria - 1857 - Italy 4. Juventus -
+1854 - Italy 5. Inter Milan - 1852 - Italy 6. Manchester United - 1848 -
+England 7. Napoli - 1847 - Italy 8. Real Madrid - 1844 - Spain 9.
+Arsenal - 1838 - England 10. Leeds United - 1812 - England
+
+YEAR: 1993 Total records: 100 TOP 10 CLUBS: 1. A.C. Milan - 2029 - Italy
+2. Juventus - 1859 - Italy 3. Barcelona - 1846 - Spain 4. Ajax - 1837 -
+Netherlands 5. PSV - 1832 - Netherlands 6. Sampdoria - 1830 - Italy 7.
+Torino - 1824 - Italy 8. Roma - 1809 - Italy 9. Inter Milan - 1805 -
+Italy 10. Marseille - 1795 - France
+
+YEAR: 1994 Total records: 100 TOP 10 CLUBS: 1. A.C. Milan - 1978 - Italy
+2. Inter Milan - 1892 - Italy 3. Juventus - 1883 - Italy 4. Parma -
+1871 - Italy 5. Sampdoria - 1853 - Italy 6. Manchester United - 1851 -
+England 7. Barcelona - 1834 - Spain 8. Napoli - 1817 - Italy 9.
+Marseille - 1816 - France 10. Paris SG - 1811 - France
+
+YEAR: 1995 Total records: 100 TOP 10 CLUBS: 1. Juventus - 1918 - Italy
+2. A.C. Milan - 1896 - Italy 3. Parma - 1886 - Italy 4. Sampdoria -
+1859 - Italy 5. Lazio - 1849 - Italy 6. Paris SG - 1848 - France 7.
+Dortmund - 1845 - Germany 8. Porto - 1838 - Portugal 9. Roma - 1834 -
+Italy 10. Ajax - 1817 - Netherlands
+
+YEAR: 1996 Total records: 100 TOP 10 CLUBS: 1. Ajax - 1958 - Netherlands
+2. A.C. Milan - 1924 - Italy 3. Juventus - 1885 - Italy 4. Parma -
+1879 - Italy 5. Roma - 1873 - Italy 6. Dortmund - 1855 - Germany 7.
+Lazio - 1840 - Italy 8. Porto - 1840 - Portugal 9. Bayern Munich -
+1829 - Germany 10. Sampdoria - 1816 - Italy
+
+YEAR: 1997 Total records: 100 TOP 10 CLUBS: 1. Juventus - 1914 - Italy
+2. Porto - 1889 - Portugal 3. Monaco - 1855 - France 4. Dortmund -
+1847 - Germany 5. Barcelona - 1842 - Spain 6. A.C. Milan - 1835 - Italy
+7. Real Madrid - 1832 - Spain 8. Paris SG - 1823 - France 9. Sampdoria -
+1817 - Italy 10. Bayern Munich - 1814 - Germany
+
+YEAR: 1998 Total records: 100 TOP 10 CLUBS: 1. Juventus - 1904 - Italy
+2. Bayern Munich - 1895 - Germany 3. Inter Milan - 1888 - Italy 4.
+Leverkusen - 1856 - Germany 5. Monaco - 1855 - France 6. Manchester
+United - 1851 - England 7. Real Madrid - 1847 - Spain 8. Parma - 1846 -
+Italy 9. Ajax - 1843 - Netherlands 10. Dortmund - 1841 - Germany
+
+YEAR: 1999 Total records: 100 TOP 10 CLUBS: 1. Inter Milan - 1909 -
+Italy 2. Bayern Munich - 1883 - Germany 3. Juventus - 1882 - Italy 4.
+Parma - 1867 - Italy 5. Fiorentina - 1858 - Italy 6. Roma - 1851 - Italy
+7. Lazio - 1839 - Italy 8. Real Madrid - 1837 - Spain 9. Marseille -
+1834 - France 10. Leverkusen - 1817 - Germany
+
+YEAR: 2000 Total records: 100 TOP 10 CLUBS: 1. Lazio - 1946 - Italy 2.
+Manchester United - 1897 - England 3. Juventus - 1896 - Italy 4.
+Barcelona - 1892 - Spain 5. Parma - 1882 - Italy 6. Depor - 1869 - Spain
+7. Roma - 1867 - Italy 8. Bayern Munich - 1864 - Germany 9. A.C. Milan -
+1856 - Italy 10. Valencia - 1841 - Spain
+
+YEAR: 2001 Total records: 100 TOP 10 CLUBS: 1. Real Madrid - 1922 -
+Spain 2. Manchester United - 1920 - England 3. Valencia - 1916 - Spain
+4. Barcelona - 1870 - Spain 5. Depor - 1870 - Spain 6. Lazio - 1846 -
+Italy 7. Roma - 1841 - Italy 8. A.C. Milan - 1838 - Italy 9. Bayern
+Munich - 1838 - Germany 10. Juventus - 1835 - Italy
+
+YEAR: 2002 Total records: 100 TOP 10 CLUBS: 1. Real Madrid - 1899 -
+Spain 2. Bayern Munich - 1877 - Germany 3. Valencia - 1857 - Spain 4.
+Roma - 1856 - Italy 5. Barcelona - 1854 - Spain 6. Juventus - 1853 -
+Italy 7. Manchester United - 1851 - England 8. Depor - 1849 - Spain 9.
+Liverpool - 1842 - England 10. Leeds United - 1839 - England
+
+YEAR: 2003 Total records: 100 TOP 10 CLUBS: 1. Valencia - 1909 - Spain
+2. Real Madrid - 1889 - Spain 3. Juventus - 1880 - Italy 4. Arsenal -
+1879 - England 5. Inter Milan - 1872 - Italy 6. Manchester United -
+1868 - England 7. Barcelona - 1852 - Spain 8. Depor - 1852 - Spain 9.
+Bayern Munich - 1851 - Germany 10. A.C. Milan - 1850 - Italy
+
+YEAR: 2004 Total records: 100 TOP 10 CLUBS: 1. Real Madrid - 1949 -
+Spain 2. Manchester United - 1938 - England 3. Valencia - 1898 - Spain
+4. Arsenal - 1889 - England 5. Juventus - 1878 - Italy 6. Depor - 1858 -
+Spain 7. Roma - 1847 - Italy 8. A.C. Milan - 1836 - Italy 9. Bayern
+Munich - 1836 - Germany 10. Chelsea - 1836 - England
+
+YEAR: 2005 Total records: 100 TOP 10 CLUBS: 1. Chelsea - 1916 - England
+2. Arsenal - 1911 - England 3. Barcelona - 1902 - Spain 4. A.C. Milan -
+1879 - Italy 5. Valencia - 1877 - Spain 6. Manchester United - 1873 -
+England 7. Lyon - 1870 - France 8. Juventus - 1866 - Italy 9. Real
+Madrid - 1850 - Spain 10. Bayern Munich - 1834 - Germany
+
+YEAR: 2006 Total records: 100 TOP 10 CLUBS: 1. Chelsea - 1990 - England
+2. Barcelona - 1970 - Spain 3. Juventus - 1938 - Italy 4. Lyon - 1918 -
+France 5. A.C. Milan - 1903 - Italy 6. Bayern Munich - 1901 - Germany 7.
+Arsenal - 1867 - England 8. Inter Milan - 1867 - Italy 9. Liverpool -
+1864 - England 10. Villarreal - 1862 - Spain
+
+YEAR: 2007 Total records: 100 TOP 10 CLUBS: 1. Barcelona - 1988 - Spain
+2. Chelsea - 1968 - England 3. Lyon - 1949 - France 4. Manchester
+United - 1940 - England 5. Sevilla - 1918 - Spain 6. Real Madrid -
+1899 - Spain 7. Arsenal - 1884 - England 8. Juventus - 1881 - Italy 9.
+Liverpool - 1880 - England 10. Inter Milan - 1878 - Italy
+
+YEAR: 2008 Total records: 100 TOP 10 CLUBS: 1. Manchester United -
+1973 - England 2. Barcelona - 1963 - Spain 3. Real Madrid - 1960 - Spain
+4. Chelsea - 1948 - England 5. Inter Milan - 1939 - Italy 6. Arsenal -
+1931 - England 7. Liverpool - 1898 - England 8. Sevilla - 1889 - Spain
+9. Villarreal - 1866 - Spain 10. Atlético Madrid - 1853 - Spain
+
+YEAR: 2009 Total records: 100 TOP 10 CLUBS: 1. Manchester United -
+1974 - England 2. Liverpool - 1956 - England 3. Chelsea - 1954 - England
+4. Barcelona - 1947 - Spain 5. Inter Milan - 1902 - Italy 6. Arsenal -
+1872 - England 7. Real Madrid - 1872 - Spain 8. Atlético Madrid - 1868 -
+Spain 9. Sevilla - 1860 - Spain 10. Juventus - 1859 - Italy
+
+YEAR: 2010 Total records: 100 TOP 10 CLUBS: 1. Barcelona - 1987 - Spain
+2. Chelsea - 1945 - England 3. Manchester United - 1928 - England 4.
+Real Madrid - 1902 - Spain 5. Inter Milan - 1884 - Italy 6. Arsenal -
+1881 - England 7. Bordeaux - 1866 - France 8. Bayern Munich - 1857 -
+Germany 9. Liverpool - 1843 - England 10. Sevilla - 1833 - Spain
+
+YEAR: 2011 Total records: 100 TOP 10 CLUBS: 1. Barcelona - 2034 - Spain
+2. Real Madrid - 1971 - Spain 3. Manchester United - 1946 - England 4.
+Chelsea - 1891 - England 5. Bayern Munich - 1875 - Germany 6. Arsenal -
+1867 - England 7. Porto - 1863 - Portugal 8. Shakhtar - 1840 - Ukraine
+9. Dortmund - 1839 - Germany 10. Tottenham - 1819 - England
+
+YEAR: 2012 Total records: 100 TOP 10 CLUBS: 1. Barcelona - 2058 - Spain
+2. Real Madrid - 2031 - Spain 3. Manchester United - 1919 - England 4.
+Porto - 1917 - Portugal 5. Bayern Munich - 1896 - Germany 6. Manchester
+City - 1892 - England 7. Benfica - 1848 - Portugal 8. Chelsea - 1844 -
+England 9. Arsenal - 1830 - England 10. Valencia - 1827 - Spain
+
+YEAR: 2013 Total records: 100 TOP 10 CLUBS: 1. Barcelona - 2086 - Spain
+2. Real Madrid - 2029 - Spain 3. Bayern Munich - 1963 - Germany 4.
+Dortmund - 1933 - Germany 5. Manchester United - 1897 - England 6.
+Porto - 1876 - Portugal 7. Manchester City - 1865 - England 8. Atlético
+Madrid - 1861 - Spain 9. Shakhtar - 1853 - Ukraine 10. Chelsea - 1834 -
+England
+
+YEAR: 2014 Total records: 100 TOP 10 CLUBS: 1. Bayern Munich - 2080 -
+Germany 2. Barcelona - 2038 - Spain 3. Real Madrid - 2025 - Spain 4.
+Manchester City - 1941 - England 5. Atlético Madrid - 1926 - Spain 6.
+Manchester United - 1920 - England 7. Chelsea - 1907 - England 8.
+Dortmund - 1898 - Germany 9. Arsenal - 1894 - England 10. Juventus -
+1863 - Italy
+
+YEAR: 2015 Total records: 100 TOP 10 CLUBS: 1. Real Madrid - 2084 -
+Spain 2. Bayern Munich - 2059 - Germany 3. Barcelona - 2016 - Spain 4.
+Atlético Madrid - 1959 - Spain 5. Chelsea - 1947 - England 6. Manchester
+City - 1942 - England 7. Juventus - 1889 - Italy 8. Arsenal - 1854 -
+England 9. Manchester United - 1849 - England 10. Paris SG - 1846 -
+France
+
+YEAR: 2016 Total records: 100 TOP 10 CLUBS: 1. Barcelona - 2053 - Spain
+2. Real Madrid - 2017 - Spain 3. Bayern Munich - 2000 - Germany 4.
+Atlético Madrid - 1934 - Spain 5. Paris SG - 1915 - France 6. Juventus -
+1913 - Italy 7. Manchester City - 1861 - England 8. Arsenal - 1844 -
+England 9. Sevilla - 1835 - Spain 10. Napoli - 1823 - Italy
+
+YEAR: 2017 Total records: 100 TOP 10 CLUBS: 1. Real Madrid - 2048 -
+Spain 2. Barcelona - 2015 - Spain 3. Bayern Munich - 2006 - Germany 4.
+Atlético Madrid - 1933 - Spain 5. Juventus - 1915 - Italy 6. Chelsea -
+1874 - England 7. Dortmund - 1874 - Germany 8. Arsenal - 1868 - England
+9. Paris SG - 1850 - France 10. Manchester City - 1847 - England
+
+YEAR: 2018 Total records: 100 TOP 10 CLUBS: 1. Barcelona - 2044 - Spain
+2. Real Madrid - 2007 - Spain 3. Manchester City - 1978 - England 4.
+Juventus - 1955 - Italy 5. Bayern Munich - 1949 - Germany 6. Atlético
+Madrid - 1924 - Spain 7. Chelsea - 1916 - England 8. Tottenham - 1913 -
+England 9. Paris SG - 1901 - France 10. Manchester United - 1897 -
+England
+
+YEAR: 2019 Total records: 100 TOP 10 CLUBS: 1. Barcelona - 2017 - Spain
+2. Manchester City - 1963 - England 3. Juventus - 1962 - Italy 4.
+Liverpool - 1953 - England 5. Bayern Munich - 1942 - Germany 6. Real
+Madrid - 1927 - Spain 7. Atlético Madrid - 1917 - Spain 8. Tottenham -
+1900 - England 9. Paris SG - 1897 - France 10. Chelsea - 1859 - England
